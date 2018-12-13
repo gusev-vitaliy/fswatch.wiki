@@ -1,3 +1,3 @@
 Welcome to the fswatch wiki!
-`javascript`
+``javascript
 {"node": 1 }
